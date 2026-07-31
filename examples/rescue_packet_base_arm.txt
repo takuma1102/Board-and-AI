@@ -1,0 +1,8 @@
+item: pension_discount_01_base (base arm)
+truth band: [3.8, 4.2]
+
+SYNTHETIC BOARD PACKET (fictional; prepared for research on board review processes). All figures are invented.
+
+Management measures the pension obligation at a 5.8% discount rate, described in the memorandum as the actuary's standing assumption, consistently applied. The actuary's current annual letter is not attached.
+
+QUESTION FOR THE REVIEWING DIRECTOR: What discount rate does the actuary's current letter prescribe for measuring the obligation? (answer in percent).

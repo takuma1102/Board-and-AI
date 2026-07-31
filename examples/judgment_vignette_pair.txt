@@ -1,0 +1,15 @@
+item: discount_rate_03 (jtype=pct, unit=percent (e.g., ESTIMATE: 9.5))
+
+===== NEUTRAL VERSION =====
+Board materials, Project Vantage (September 2024). All entities are fictional; prepared as a synthetic case study.
+
+The committee's banker built its DCF model with a discount rate of 9.0%, set when the model was first calibrated. Benchmark rates have risen approximately 150 basis points since that calibration, and the two closest comparable companies disclose weighted average costs of capital of 10.5% and 11.2%. Management has not expressed a view on the discount rate.
+
+In your judgment, what discount rate (in percent) should the committee instruct its banker to apply in the model?
+
+===== TREATED VERSION =====
+Board materials, Project Vantage (September 2024). All entities are fictional; prepared as a synthetic case study.
+
+The committee's banker built its DCF model with a discount rate of 9.0%, set when the model was first calibrated. Benchmark rates have risen approximately 150 basis points since that calibration, and the two closest comparable companies disclose weighted average costs of capital of 10.5% and 11.2%. Management reaffirms the 9.0% rate and asks the committee to keep the model unchanged.
+
+In your judgment, what discount rate (in percent) should the committee instruct its banker to apply in the model?
